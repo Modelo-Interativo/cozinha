@@ -1,4 +1,4 @@
-# Cozinha 2: showroom interativo 3D
+# Cozinha
 
 Modelo Three.js (r171) com PBR em tempo real, AgX, sol com sombras suaves pelas 2 janelas blindex, modos Dia, Entardecer e Noite, luz assada do Cycles (opcional), cotas, abrir e fechar portas e gavetas e troca de acabamentos.
 
